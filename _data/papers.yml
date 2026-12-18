@@ -13,6 +13,7 @@
     display: Project Page
 
 - title: Modality-agnostic brain-tuning of text and speech representations
+  image: modality_agnostic_iclr2027.png
   authors: Anuja Negi*, <b>Subba Reddy Oota*</b>, Fatma Deniz
   venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
   venue_abbr: ICLR
@@ -23,6 +24,7 @@
     display: OpenReview
 
 - title: Brain alignment of reasoning and action representations from vision–language and action models during naturalistic gameplay
+  image: atari_games_brainalignment_iclr2027.png
   authors: <b>Subba Reddy Oota</b>, Anant Khandelwal, Khushbu Pahwa, Satya Sai Srinath Namburi GNVV, Tanmoy Chakraborty, Raju Surampudi Bapi, Manish Gupta
   venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
   venue_abbr: ICLR
