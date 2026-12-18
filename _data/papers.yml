@@ -1,14 +1,49 @@
 - title: "Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution"
   image: declaration_gap_2026.png
-  authors: <b>Subba Reddy Oota</b>, Francisco Herrera, Jordi Cabot Sagrera, Marcos López de Prado, Shadab Khan
-  venue: Arxiv (Pre-print)
-  venue_abbr: Arxiv
-  year: '2026'
+  authors: <b>Subba Reddy Oota</b>, Francisco Herrera, Jordi Cabot, Marcos López de Prado, Shadab Khan
+  venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
+  venue_abbr: ICLR
+  year: '2027'
   links:
+  - url: https://openreview.net/forum?id=w9BVpxnDll
+    display: OpenReview
   - url: https://arxiv.org/pdf/2609.38108
     display: Arxiv
   - url: https://subbareddy248.github.io/projects/declaration-gap-site/
     display: Project Page
+
+- title: Modality-agnostic brain-tuning of text and speech representations
+  authors: Anuja Negi*, <b>Subba Reddy Oota*</b>, Fatma Deniz
+  venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
+  venue_abbr: ICLR
+  year: '2027'
+  equal_contribution: true
+  links:
+  - url: https://openreview.net/forum?id=0WCcHHgrvl
+    display: OpenReview
+
+- title: Brain alignment of reasoning and action representations from vision–language and action models during naturalistic gameplay
+  authors: <b>Subba Reddy Oota</b>, Anant Khandelwal, Khushbu Pahwa, Satya Sai Srinath Namburi GNVV, Tanmoy Chakraborty, Raju Surampudi Bapi, Manish Gupta
+  venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
+  venue_abbr: ICLR
+  year: '2027'
+  links:
+  - url: https://openreview.net/forum?id=Kh9cce1kjv
+    display: OpenReview
+
+- title: "Task-conditioned probing of instruction-tuned multimodal LLMs: Region-specific brain alignment patterns under naturalistic stimuli"
+  image: instrcution_tuned_2025.PNG
+  authors: <b>Subba Reddy Oota</b>, Khushbu Pahwa, Prachi Jindal, Satya Sai Srinath Namburi GNVV, Maneesh Kumar Singh, Tanmoy Chakraborty, Raju Surampudi Bapi, Manish Gupta
+  venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
+  venue_abbr: ICLR
+  year: '2027'
+  links:
+  - url: https://openreview.net/forum?id=iQ0n4eljPQ
+    display: OpenReview
+  - url: https://www.arxiv.org/pdf/2506.08277
+    display: Arxiv
+  - url: https://github.com/subbareddy248/mllm_videos
+    display: GitHub
 
 - title: Linguistic Properties and Model Scale in Brain Encoding - From Small to Compressed Language Models
   image: icml_image_2026.png
@@ -87,20 +122,6 @@
     display: Slides
   - url: https://paperform.co/file/s3.amazonaws.com/pf-user-files-01/u-59356/uploads/2025-12-13/lz930w1/AACL%202025_Find-371.pdf?expires=1766192011&signature=d9943b75905db6af36d307415650625e84967169e58e68adee6b49379b43258e
     display: Poster
-
-- title: Instruction-Tuned Video-Audio Models Elucidate Functional Specialization
-    in the Brain
-  image: instrcution_tuned_2025.PNG
-  authors: <b>Subba Reddy Oota</b>, Khushbu Pahwa, Prachi Jindal, Satyasai Srinath
-    Namburi, Maneesh Singh, Tanmoy Chakraborty, Raju S. Bapi, Manish Gupta
-  venue: Arxiv (Pre-print)
-  venue_abbr: Arxiv
-  year: '2025'
-  links:
-  - url: https://www.arxiv.org/pdf/2506.08277
-    display: Arxiv
-  - url: https://github.com/subbareddy248/mllm_videos
-    display: GitHub
 
 - title: 'USDC: A Dataset of <u>U</u>ser <u>S</u>tance and <u>D</u>ogmatism in Long
     <u>C</u>onversations'
