@@ -4,6 +4,7 @@
   venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
   venue_abbr: ICLR
   year: '2027'
+  acceptance_rate: "24% of 45k submissions; Top 4% by review scores: 4, 3, 3, 3"
   links:
   - url: https://openreview.net/forum?id=w9BVpxnDll
     display: OpenReview
@@ -18,6 +19,7 @@
   venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
   venue_abbr: ICLR
   year: '2027'
+  acceptance_rate: "24%"
   equal_contribution: true
   links:
   - url: https://openreview.net/forum?id=0WCcHHgrvl
@@ -29,6 +31,7 @@
   venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
   venue_abbr: ICLR
   year: '2027'
+  acceptance_rate: "24%"
   links:
   - url: https://openreview.net/forum?id=Kh9cce1kjv
     display: OpenReview
@@ -39,6 +42,7 @@
   venue: <a href="https://iclr.cc/Conferences/2027" target="_blank">ICLR 2027</a> <strong>(A*)</strong>
   venue_abbr: ICLR
   year: '2027'
+  acceptance_rate: "24%"
   links:
   - url: https://openreview.net/forum?id=iQ0n4eljPQ
     display: OpenReview
