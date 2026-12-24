@@ -1,3 +1,8 @@
+- date: Dec 25, 2026
+  title: "Selected as a TMLR Expert Reviewer for 2026"
+  description: "Honoured to be among the 70 Expert Reviewers selected by Transactions on Machine Learning Research (TMLR) in recognition of detailed reviews, constructive engagement with authors, and timely evaluations. [<a href='https://jmlr.org/tmlr/reviewers.html' target='_blank'>TMLR Reviewers</a>]"
+  link: "https://openreview.net/group?id=TMLR/Expert_Reviewers"
+
 - date: Dec 18, 2026
   title: "Four papers accepted at ICLR 2027"
   description: "(<font color='red'>A*</font>) (Acceptance rate: 24% of 45k submissions)<br>1. <a href='https://openreview.net/forum?id=0WCcHHgrvl' target='_blank'>Modality-agnostic brain-tuning of text and speech representations</a><br>2. <a href='https://openreview.net/forum?id=Kh9cce1kjv' target='_blank'>Brain alignment of reasoning and action representations from vision–language and action models during naturalistic gameplay</a><br>3. <a href='https://openreview.net/forum?id=iQ0n4eljPQ' target='_blank'>Task-conditioned probing of instruction-tuned multimodal LLMs: Region-specific brain alignment patterns under naturalistic stimuli</a><br>4. <a href='https://openreview.net/forum?id=w9BVpxnDll' target='_blank'>Do LLM Agents Execute the Plans They Declare? From Planning-Mode Declaration to Pattern-Specific Execution</a> <font color='blue'>(Top 4% of submissions by review scores: 4, 3, 3, 3)</font>"

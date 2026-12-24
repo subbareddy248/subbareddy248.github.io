@@ -40,6 +40,7 @@ permalink: /service
 
 ### Journal Reviews
 <ul>
+    <li><span class="role">Expert Reviewer</span><span class="conference-name">Transactions on Machine Learning Research (TMLR)</span> <span class="conference-year">2026</span></li>
     <li><span class="conference-name">Nature Human Behavior</span></li>
     <li><span class="conference-name">IEEE Transactions on Neural Networks and Learning Systems (TNNLS)</span></li>
     <li><span class="conference-name">Frontiers in Neuroscience</span></li>
